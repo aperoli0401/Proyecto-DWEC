@@ -63,6 +63,6 @@ Para evitar conflictos durante el desarrollo colaborativo, seguimos una estrateg
 
 ## 👥 Autores (Grupo de Trabajo)
 
-* **[Adrian Campos Espejo]** — _Completar con el trabajo a realizar_
-* **[Alejandro Peralta Oliva]** — _Completar con el trabajo a realizar_
-* **[Aday Trandafir Garcia]** — _Completar con el trabajo a realizar_
+* **[Adrian Campos Espejo]** — _Interfaz, eventos y flujos (app.js)_
+* **[Alejandro Peralta Oliva]** — _Lógica de datos (storage.js)_
+* **[Aday Trandafir Garcia]** — _HTML y CSS (index.html / styles.css / ui.js)_
