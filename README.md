@@ -47,7 +47,9 @@ elixir-de-vida/
 Para evitar conflictos durante el desarrollo colaborativo, seguimos una estrategia de ramas por funcionalidad (*Feature Branches*):
 
 * `main`: Rama principal con la versión estable y funcional del proyecto.
-* 
+* `alejandro/data storage`: Gestión de `localstorage`, datos iniciales, CRUD y favoritos (`js/storages.js`).
+* `aday/interfaz-ui`: Maquetación HTML/CSS y renderizado dinámico del DOM (`index.html`, `css/styles.css`, `js/ui.js`).
+* `adrian/logica-eventos`: Controlador de eventos, validaciones, paginación, filtros y botón aleatorio (`js/app.js`).
 
 
 ---
